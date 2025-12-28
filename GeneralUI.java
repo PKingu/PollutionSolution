@@ -216,7 +216,7 @@ public class GeneralUI extends Application {
         statsdropdown.getItems().addAll("Highest", "Average by Period", "Average by Area");
 
 
-        //Listeners for the comboboxes, also resets checkboxes everytime map dropdown boxes altered
+        //Listeners for the comboboxes, also resets checkboxes everytime map comboboxes altered
         dropdown1.setOnAction(e -> {handleComboBoxSelection(dropdown2, dropdown1, statsdropdown);
                                     checkPollutionFilter(greenCheck, yellowCheck, orangeCheck, redCheck, crimsonCheck, purpleCheck);});
         dropdown2.setOnAction(e -> {handleComboBoxSelection(dropdown2, dropdown1, statsdropdown);
@@ -246,7 +246,6 @@ public class GeneralUI extends Application {
 
         // create the primary scene within the tab pane
         Scene mainScene = new Scene(tabPane, 800, 600);
-
 
         //connect external css file
         mainScene.getStylesheets().add(Objects.requireNonNull(getClass().getResource("dark-style.css")).toExternalForm()); // this is to prevent nullpointer exceptions when accessing css files

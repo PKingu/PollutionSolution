@@ -157,6 +157,10 @@
     -fx-text-fill: #ffffff;
 }
 
+.combo-box .list-cell {
+    -fx-text-fill: white;
+}
+
 /* Checkboxes */
 .check-box {
     -fx-text-fill: #cccccc;
